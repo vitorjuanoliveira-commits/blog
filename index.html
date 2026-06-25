@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jet Motos Preparações</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+header{
+    background:linear-gradient(135deg,#ff3c00,#ff8800);
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+nav{
+    background:#000;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff8800;
+}
+
+.hero{
+    position:relative;
+    width:100%;
+    height:500px;
+    overflow:hidden;
+}
+
+.hero img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    filter:brightness(40%);
+}
+
+.hero-texto{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    width:90%;
+}
+
+.hero-texto h2{
+    font-size:4rem;
+    color:#ff8800;
+    margin-bottom:15px;
+    text-shadow:2px 2px 10px rgba(0,0,0,.8);
+}
+
+.hero-texto p{
+    font-size:1.2rem;
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.cards{
+    max-width:1200px;
+    margin:50px auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1b1b1b;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 0 15px rgba(255,136,0,.3);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.conteudo{
+    padding:20px;
+}
+
+.conteudo h3{
+    color:#ff8800;
+    margin-bottom:10px;
+}
+
+.conteudo p{
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+button{
+    background:#ff8800;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+button:hover{
+    background:#ff5500;
+}
+
+footer{
+    background:#000;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+@media(max-width:768px){
+    .hero-texto h2{
+        font-size:2.5rem;
+    }
+
+    .hero-texto p{
+        font-size:1rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🏍️ Jet Motos Preparações</h1>
+    <p>O mundo das motos preparadas e dos motores mais potentes</p>
+</header>
+
+<nav>
+    <a href="#">Início</a>
+    <a href="#">Projetos</a>
+    <a href="#">Preparações</a>
+    <a href="#">Motorzão</a>
+    <a href="#">Contato</a>
+</nav>
+
+<section class="hero">
+    <img src="https://i.playboard.app/p/2gSbxYMk1ZIa8hHOdDtUMI02V0i9XiCbeSZN0kaMbM1JuFZryC4O8VBSkByVdx10f4KU5mHCFw/default.jpg" alt="Jet Motos Preparações">
+
+    <div class="hero-texto">
+        <h2>Jet Motos Preparações</h2>
+        <p>
+            Acompanhe os projetos mais insanos, motores preparados,
+            escapamentos esportivos e motos que entregam potência extrema.
+        </p>
+    </div>
+</section>
+
+<section class="cards">
+
+    <article class="card">
+        <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=800" alt="">
+        <div class="conteudo">
+            <h3>Motos acima de 200 HP</h3>
+            <p>
+                Conheça as máquinas capazes de ultrapassar os 300 km/h
+                com aceleração impressionante.
+            </p>
+            <button>Ler mais</button>
+        </div>
+    </article>
+
+    <article class="card">
+        <img src="https://images.unsplash.com/photo-1609630875171-b1321377ee65?w=800" alt="">
+        <div class="conteudo">
+            <h3>Preparações Extremas</h3>
+            <p>
+                Turbos, remapeamentos e modificações que transformam
+                qualquer moto em um verdadeiro foguete.
+            </p>
+            <button>Ler mais</button>
+        </div>
+    </article>
+
+    <article class="card">
+        <img src="https://images.unsplash.com/photo-1517846693594-1567da72af75?w=800" alt="">
+        <div class="conteudo">
+            <h3>Projetos Exclusivos</h3>
+            <p>
+                Veja algumas das motos mais impressionantes preparadas
+                por apaixonados por velocidade.
+            </p>
+            <button>Ler mais</button>
+        </div>
+    </article>
+
+</section>
+
+<footer>
+    <p>© 2026 Jet Motos Preparações - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
